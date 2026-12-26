@@ -1,2 +1,8 @@
-# cellphone-price-classification-or-mobile-price-prediction-ml
-An end-to-end Machine Learning pipeline utilizing Logistic Regression, SVM, Random Forest, and Gradient Boosting to classify mobile phone price categories. Evaluated with multiclass OVR ROC-AUC and confusion matrices to help businesses optimize pricing strategies based on hardware specifications.
+
+# Cellphone Price Prediction & Business Analytics
+
+This project establishes an end-to-end Machine Learning solution to categorize cellphone pricing tiers based on hardware specifications (RAM, Battery Power, Pixel Resolution, etc.). This helps new market entrants structure pricing strategies cleanly without over- or under-pricing products.
+
+## 📊 Key Highlights
+- **Exploratory Data Analysis:** Checked feature distributions and established that RAM (>0.91 correlation) is the leading price driver.
+- **Multi-Model Pipeline:** Trained and evaluated Logistic Regression, Random Forest, SVC, and Gradient Boosting Classifiers.
